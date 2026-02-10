@@ -2,6 +2,9 @@
 ![Game](https://img.shields.io/badge/game-web_game-purple)
 ![Engine](https://img.shields.io/badge/engine-vanilla_JS-yellow)
 ![Platform](https://img.shields.io/badge/platform-github_pages-black)
+![Fun](https://img.shields.io/badge/vibe-silly-orange)
+![Difficulty](https://img.shields.io/badge/độ_khó-khóc_thét-red)
+
 A small **Flappy Bird–inspired** browser game built with **HTML5 Canvas**, **CSS3**, and **vanilla JavaScript**, featuring an extra fun and experimental **Silly Bird** mode.  
 This project is created **for learning and educational purposes only**.
 
