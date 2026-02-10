@@ -1,9 +1,10 @@
 ## Flappy Mini x Silly Bird
+![Status](https://img.shields.io/badge/status-completed-success)
+![Build](https://img.shields.io/badge/build-passing-brightgreen)
 ![Game](https://img.shields.io/badge/game-web_game-purple)
-![Engine](https://img.shields.io/badge/engine-vanilla_JS-yellow)
-![Platform](https://img.shields.io/badge/platform-github_pages-black)
-![Fun](https://img.shields.io/badge/vibe-silly-orange)
-![Difficulty](https://img.shields.io/badge/độ_khó-khóc_thét-red)
+![Genre](https://img.shields.io/badge/genre-arcade-orange)
+![JavaScript](https://img.shields.io/badge/code-JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Platform](https://img.shields.io/badge/platform-GitHub_Pages-black)
 
 A small **Flappy Bird–inspired** browser game built with **HTML5 Canvas**, **CSS3**, and **vanilla JavaScript**, featuring an extra fun and experimental **Silly Bird** mode.  
 This project is created **for learning and educational purposes only**.
